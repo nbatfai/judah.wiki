@@ -59,9 +59,9 @@ If `cmake .` finishes without problems you can run the `make` command to build S
 ### Running
 
 To run Samu, type the following command
-
+```
 ./samu 2>out
-
+```
 If you use ncurses you will see something like this:
 
 ![Samu TUI](https://cloud.githubusercontent.com/assets/3148120/9903283/944ed5a2-5c75-11e5-9f97-ca200944edbe.png)
