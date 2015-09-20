@@ -30,3 +30,28 @@ Or, if you want to use GUI you need uncomment the following line:
 set(DISP_CURSES ON)
 #set(DISP_CURSES OFF)
 ```
+After finishing the edit of the CMakeLists.txt type `cmake .`
+```
+nbatfai@orchmach:~/GitHubRepos/judah$ cmake .
+-- Found CUDA: /usr/local/cuda-7.0 (found version "7.0") 
+-- Found Curses: /usr/lib/x86_64-linux-gnu/libcurses.so  
+-- Try OpenMP C flag = [-fopenmp]
+-- Performing Test OpenMP_FLAG_DETECTED
+-- Performing Test OpenMP_FLAG_DETECTED - Success
+-- Try OpenMP CXX flag = [-fopenmp]
+-- Performing Test OpenMP_FLAG_DETECTED
+-- Performing Test OpenMP_FLAG_DETECTED - Success
+-- Found OpenMP: -fopenmp  
+-- Boost version: 1.55.0
+-- Found the following Boost libraries:
+--   date_time
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.8") 
+-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found suitable version "1.2.51", minimum required is "1.2.9") 
+-- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.5.2") 
+-- Found PNGwriter: /home/nbatfai/NLP/pngwriter/lib/libpngwriter.so;/usr/lib/x86_64-linux-gnu/libpng.so;/usr/lib/x86_64-linux-gnu/libz.so;/usr/lib/x86_64-linux-gnu/libfreetype.so (found version "0.5.4") 
+-- Link Grammar  found.
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/nbatfai/GitHubRepos/judah
+```
+
