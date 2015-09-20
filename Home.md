@@ -25,7 +25,7 @@ Building Samu, uncomment the appropriate lines in the file CMakeLists.txt. For e
 set(CUDA_LAYERS ON)
 #set(CUDA_LAYERS OFF)
 ```
-Or, if you want to use GUI you need uncomment the following line:
+Or, if you want to use TUI you need uncomment the following line:
 ```
 set(DISP_CURSES ON)
 #set(DISP_CURSES OFF)
