@@ -4,7 +4,7 @@
 
 ### Installation of related software
 
-Troubleshooting/FAQ
+**Troubleshooting/FAQ**
 
 When installing link-grammar (https://github.com/opencog/link-grammar) we got the following error "_cannot find jni.h in standard location_".
 
@@ -54,4 +54,20 @@ nbatfai@orchmach:~/GitHubRepos/judah$ cmake .
 -- Generating done
 -- Build files have been written to: /home/nbatfai/GitHubRepos/judah
 ```
+If `cmake .` finishes without problems you can run the `make` command to build Samu.
 
+### Running
+
+To run Samu, type the following command
+
+./samu 2>out
+
+If you use ncurses you will see something like this:
+
+![Samu TUI](https://cloud.githubusercontent.com/assets/3148120/9903283/944ed5a2-5c75-11e5-9f97-ca200944edbe.png)
+
+In another terminal window, run the command
+```
+tail -f out|grep iter
+```
+to see Samu's "training curve".
