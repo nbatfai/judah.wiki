@@ -19,3 +19,14 @@ Finally the variable `CPPFLAGS` should be set before typing the `./configure` co
 export CPPFLAGS=-I$JAVA_HOME/include
 ```
 ### Installation of Samu
+
+Building Samu, uncomment the appropriate lines in the file CMakeLists.txt. For example, if you have CUDA installed on your system Samu may be built with CUDA support, 
+```
+#set(CUDA_LAYERS ON)
+set(CUDA_LAYERS OFF)
+```
+Or, if you want to use GUI you need uncomment the following line:
+```
+set(DISP_CURSES ON)
+#set(DISP_CURSES OFF)
+```
