@@ -22,8 +22,8 @@ export CPPFLAGS=-I$JAVA_HOME/include
 
 Building Samu, uncomment the appropriate lines in the file CMakeLists.txt. For example, if you have CUDA installed on your system Samu may be built with CUDA support, 
 ```
-#set(CUDA_LAYERS ON)
-set(CUDA_LAYERS OFF)
+set(CUDA_LAYERS ON)
+#set(CUDA_LAYERS OFF)
 ```
 Or, if you want to use GUI you need uncomment the following line:
 ```
