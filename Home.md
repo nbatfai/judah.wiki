@@ -1,5 +1,7 @@
 # Samu for Linux
 
+This documentation is based on the version of Samu tagged with "Judah". 
+
 ## How to install Samu's descendants on GNU/Linux systems
 
 ### Installation of related software
