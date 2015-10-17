@@ -1,4 +1,4 @@
-# Samu for Linux
+# Samu (Judah) for Linux
 
 This documentation is based on the version of Samu tagged with ["Judah"](https://github.com/nbatfai/judah). 
 
